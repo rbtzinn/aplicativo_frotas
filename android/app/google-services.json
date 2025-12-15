@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321641862644",
+    "project_id": "frotagov",
+    "storage_bucket": "frotagov.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321641862644:android:6cd3df0cc6ede260d195a1",
+        "android_client_info": {
+          "package_name": "com.example.frota_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbebKxnp7kI-ygCsIxJesYTClbwGlnMSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
